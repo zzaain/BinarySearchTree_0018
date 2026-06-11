@@ -41,6 +41,12 @@ public:
         Node *currentNode = NULL;
 
         search(element, parent, currentNode);
+
+        if (parent == NULL)
+        {
+            ROOT = newNode;
+            return;
+        }
     }
 
     //this function searches the current node of the specified node
