@@ -28,6 +28,21 @@ public:
         ROOT = NULL; // Initializing ROOT to nul
     }
 
+    // Insert a node in the binary search tree
+    void insert(string element)
+    {
+        Node *newNode = new Node(element, NULL, NULL);
+
+        newNode->info = element;
+        newNode->leftchild = NULL;
+        newNode->rightchild = NULL;
+
+        Node *parent = NULL;
+        Node *currentNode = NULL;
+
+        search(element, parent, currentNode);
+    }
+
     //this function searches the current node of the specified node
     //as well as the current node of its parrent
     void search(string element, Node *&parent, Node *&currentNode)
